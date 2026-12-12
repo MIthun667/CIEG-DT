@@ -1,0 +1,6 @@
+# Dataset config for sem
+name: "sem"
+train_path: "/home/mithon-hossain/projects/Multilabel/sem/train.csv"
+dev_path: "/home/mithon-hossain/projects/Multilabel/sem/dev.csv"
+test_path: "/home/mithon-hossain/projects/Multilabel/sem/test.csv"
+format: "csv"

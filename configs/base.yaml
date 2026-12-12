@@ -1,0 +1,83 @@
+# Base configuration for CIEG-DT
+seed: 42
+device: cuda
+n_gpus: 1
+
+model_config_path: "configs/model/cieg_dt.yaml"
+
+# These flags control architectural presence
+# They are merged with model_config during loading
+model:
+  use_evidence: true
+  use_instance_graph: true
+
+training:
+  epochs: 8
+  batch_size: 12
+  eval_batch_size: 24
+  learning_rate: 2e-5
+  weight_decay: 0.01
+  warmup_ratio: 0.10
+  grad_clip: 1.0
+  num_workers: 2
+  use_amp: true
+  patience: 3
+  monitor_metric: "macro_f1"
+
+intervention:
+  enabled: true
+  type: "evidence_masking"
+  top_k: 3
+  max_mask_ratio: 0.20
+  mask_positive_labels_only: true
+  preserve_special_tokens: true
+  detach_evidence_scores: true
+  max_intervention_labels_per_sample: 2
+  margin_pred: 0.05
+  margin_graph: 0.02
+
+evidence:
+  enabled: true
+  top_k_tokens_to_save: 5
+  entropy_regularization: true
+  exclude_special_tokens: true
+  exclude_padding_tokens: true
+  save_evidence_examples: true
+  save_evidence_diagnostics: true
+
+graph:
+  global_graph_enabled: true
+  instance_graph_enabled: true
+  regularization_enabled: true
+  regularization_type: "soft"
+  detach_global_graph: true
+  global_graph_smoothing: 1.0
+  global_graph_temperature: 1.0
+  global_graph_mix_weight: 0.5
+  max_regularization_strength: 0.10
+  save_graph_diagnostics: true
+  use_uncertainty_fusion: true
+
+threshold:
+  enabled: true
+  type: "dynamic"
+  base_threshold: 0.5
+  min_threshold: 0.05
+  max_threshold: 0.95
+  regularize_to_base: true
+  lambda_threshold_reg: 0.01
+  freeze_after_epoch: null
+  validation_calibration_only: false
+  save_threshold_diagnostics: true
+  temperature: 0.10
+
+losses:
+  lambda_graph: 0.01
+  lambda_evidence: 0.001
+  lambda_intervention: 0.10
+  lambda_threshold: 0.10
+  lambda_calibration: 0.05
+  lambda_intervention_graph: 0.50
+
+reporting:
+  num_interpretability_examples: 10

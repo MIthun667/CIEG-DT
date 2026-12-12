@@ -1,0 +1,28 @@
+[
+  {
+    "dataset":"sem",
+    "ablation":"baseline_encoder_sigmoid",
+    "seed":"42",
+    "micro_f1_fixed":null,
+    "macro_f1_fixed":null,
+    "micro_f1_dyn":null,
+    "macro_f1_dyn":null,
+    "avg_precision":null,
+    "ece":null,
+    "brier":null,
+    "loss":null
+  },
+  {
+    "dataset":"sem",
+    "ablation":"full_cieg_dt",
+    "seed":"42",
+    "micro_f1_fixed":null,
+    "macro_f1_fixed":null,
+    "micro_f1_dyn":null,
+    "macro_f1_dyn":null,
+    "avg_precision":null,
+    "ece":null,
+    "brier":null,
+    "loss":null
+  }
+]

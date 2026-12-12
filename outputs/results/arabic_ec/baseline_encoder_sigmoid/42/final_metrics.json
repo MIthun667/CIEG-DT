@@ -1,0 +1,120 @@
+{
+  "metrics_fixed_threshold": {
+    "micro_f1": 0.7089658751784093,
+    "macro_f1": 0.6217511870254054,
+    "jaccard": 0.5907381266076918,
+    "hamming_loss": 0.13432746436699006
+  },
+  "metrics_dynamic_threshold": {
+    "micro_f1": 0.7089658751784093,
+    "macro_f1": 0.6217511870254054,
+    "jaccard": 0.5907381266076918,
+    "hamming_loss": 0.13432746436699006
+  },
+  "ranking_metrics": {
+    "avg_precision": 0.6516061087151573,
+    "ranking_loss": 0.07807657318526884,
+    "coverage_error": 3.4808959156785244,
+    "lrap": 0.8593498017378124
+  },
+  "calibration_metrics": {
+    "ece": 0.060939706595551965,
+    "brier": 0.09926818311214447
+  },
+  "per_label_metrics_summary": [
+    {
+      "label": "anger",
+      "f1": 0.8176,
+      "ap": 0.8901608516811476,
+      "mean_prob": 0.4451473355293274,
+      "mean_threshold": 0.5,
+      "support": 609
+    },
+    {
+      "label": "anticipation",
+      "f1": 0.34615384615384615,
+      "ap": 0.3004531189146179,
+      "mean_prob": 0.18308117985725403,
+      "mean_threshold": 0.5,
+      "support": 158
+    },
+    {
+      "label": "disgust",
+      "f1": 0.6225895316804407,
+      "ap": 0.639778524060799,
+      "mean_prob": 0.28574806451797485,
+      "mean_threshold": 0.5,
+      "support": 316
+    },
+    {
+      "label": "fear",
+      "f1": 0.7596638655462185,
+      "ap": 0.8490632661231611,
+      "mean_prob": 0.2331090271472931,
+      "mean_threshold": 0.5,
+      "support": 295
+    },
+    {
+      "label": "joy",
+      "f1": 0.8471177944862155,
+      "ap": 0.9241352485846245,
+      "mean_prob": 0.2798478901386261,
+      "mean_threshold": 0.5,
+      "support": 393
+    },
+    {
+      "label": "love",
+      "f1": 0.8030112923462986,
+      "ap": 0.8865765448819193,
+      "mean_prob": 0.2950109839439392,
+      "mean_threshold": 0.5,
+      "support": 367
+    },
+    {
+      "label": "optimism",
+      "f1": 0.7888446215139442,
+      "ap": 0.8596003826202363,
+      "mean_prob": 0.2855091094970703,
+      "mean_threshold": 0.5,
+      "support": 344
+    },
+    {
+      "label": "pessimism",
+      "f1": 0.5219206680584552,
+      "ap": 0.4932504845386526,
+      "mean_prob": 0.39568597078323364,
+      "mean_threshold": 0.5,
+      "support": 377
+    },
+    {
+      "label": "sadness",
+      "f1": 0.7581699346405228,
+      "ap": 0.8607130555429439,
+      "mean_prob": 0.45856407284736633,
+      "mean_threshold": 0.5,
+      "support": 579
+    },
+    {
+      "label": "surprise",
+      "f1": 0.23684210526315788,
+      "ap": 0.1864836786105443,
+      "mean_prob": 0.05306112393736839,
+      "mean_threshold": 0.5,
+      "support": 38
+    },
+    {
+      "label": "trust",
+      "f1": 0.3373493975903614,
+      "ap": 0.2774520403080839,
+      "mean_prob": 0.09076739847660065,
+      "mean_threshold": 0.5,
+      "support": 77
+    }
+  ],
+  "rare_label_metrics": {
+    "micro_f1": 0.5428809325562032,
+    "macro_f1": 0.420002303638396,
+    "jaccard": 0.16392182696530525,
+    "hamming_loss": 0.09041501976284586
+  }
+}

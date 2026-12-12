@@ -1,0 +1,6 @@
+# Dataset config for exa
+name: "exa"
+train_path: "/home/mithon-hossain/projects/Multilabel/exa/ExaAEC_train.csv"
+dev_path: "/home/mithon-hossain/projects/Multilabel/exa/ExaAEC_val.csv"
+test_path: "/home/mithon-hossain/projects/Multilabel/exa/ExaAEC_test.csv"
+format: "csv"

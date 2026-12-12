@@ -1,0 +1,18 @@
+{
+  "rare_threshold": 403.6,
+  "rare_labels": [
+    "anticipation",
+    "fear",
+    "surprise",
+    "trust"
+  ],
+  "common_labels": [
+    "anger",
+    "disgust",
+    "joy",
+    "love",
+    "optimism",
+    "pessimism",
+    "sadness"
+  ]
+}

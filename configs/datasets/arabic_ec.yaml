@@ -1,0 +1,6 @@
+# Dataset config for Arabic_EC
+name: "arabic_ec"
+train_path: "/home/mithon-hossain/projects/Multilabel/Arabic/E-c/train.txt"
+dev_path: "/home/mithon-hossain/projects/Multilabel/Arabic/E-c/validation.txt"
+test_path: "/home/mithon-hossain/projects/Multilabel/Arabic/E-c/test.txt"
+format: "txt"

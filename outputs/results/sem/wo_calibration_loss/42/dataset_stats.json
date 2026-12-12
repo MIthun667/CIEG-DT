@@ -1,0 +1,74 @@
+{
+  "train": {
+    "split": "train",
+    "n_samples": 901,
+    "n_labels": 6,
+    "avg_text_len_chars": 75.63374028856826,
+    "avg_labels_per_sample": 1.7702552719200888,
+    "empty_label_rows": 91,
+    "label_counts": {
+      "anger": 296,
+      "joy": 153,
+      "disgust": 206,
+      "sadness": 404,
+      "fear": 223,
+      "surprise": 313
+    },
+    "label_ratios": {
+      "anger": 0.32852386237513875,
+      "joy": 0.16981132075471697,
+      "disgust": 0.2286348501664817,
+      "sadness": 0.4483906770255272,
+      "fear": 0.24750277469478357,
+      "surprise": 0.34739178690344064
+    }
+  },
+  "dev": {
+    "split": "dev",
+    "n_samples": 100,
+    "n_labels": 6,
+    "avg_text_len_chars": 77.68,
+    "avg_labels_per_sample": 1.7,
+    "empty_label_rows": 12,
+    "label_counts": {
+      "anger": 31,
+      "joy": 13,
+      "disgust": 28,
+      "sadness": 40,
+      "fear": 26,
+      "surprise": 32
+    },
+    "label_ratios": {
+      "anger": 0.31,
+      "joy": 0.13,
+      "disgust": 0.28,
+      "sadness": 0.4,
+      "fear": 0.26,
+      "surprise": 0.32
+    }
+  },
+  "test": {
+    "split": "test",
+    "n_samples": 902,
+    "n_labels": 6,
+    "avg_text_len_chars": 76.14523281596452,
+    "avg_labels_per_sample": 1.752771618625277,
+    "empty_label_rows": 93,
+    "label_counts": {
+      "anger": 293,
+      "joy": 160,
+      "disgust": 202,
+      "sadness": 405,
+      "fear": 216,
+      "surprise": 305
+    },
+    "label_ratios": {
+      "anger": 0.32483370288248337,
+      "joy": 0.17738359201773837,
+      "disgust": 0.22394678492239467,
+      "sadness": 0.4490022172949002,
+      "fear": 0.2394678492239468,
+      "surprise": 0.33813747228381374
+    }
+  }
+}

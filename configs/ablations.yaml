@@ -1,0 +1,79 @@
+full_cieg_dt: {}
+
+baseline_encoder_sigmoid:
+  model:
+    use_evidence: false
+    use_instance_graph: false
+  graph:
+    global_graph_enabled: false
+    regularization_enabled: false
+    use_uncertainty_fusion: false
+  threshold:
+    enabled: false
+  intervention:
+    enabled: false
+  losses:
+    lambda_calibration: 0.0
+
+wo_evidence:
+  model:
+    use_evidence: false
+
+wo_evidence_intervention:
+  intervention:
+    enabled: false
+
+wo_instance_graph:
+  model:
+    use_instance_graph: false
+
+wo_global_graph_regularization:
+  graph:
+    regularization_enabled: false
+
+wo_global_graph_fusion:
+  graph:
+    global_graph_enabled: false
+
+instance_graph_only:
+  graph:
+    global_graph_enabled: false
+    regularization_enabled: false
+
+global_graph_only:
+  model:
+    use_instance_graph: false
+
+wo_uncertainty_fusion:
+  graph:
+    use_uncertainty_fusion: false
+
+fixed_threshold_05:
+  threshold:
+    enabled: false
+
+dynamic_threshold_no_regularization:
+  threshold:
+    regularize_to_base: false
+
+dynamic_threshold_regularized:
+  threshold:
+    regularize_to_base: true
+
+wo_calibration_loss:
+  losses:
+    lambda_calibration: 0.0
+
+wo_graph_regularization:
+  losses:
+    lambda_graph: 0.0
+
+evidence_direct_scorer:
+  model:
+    scorer_type: "direct"
+    evidence_dim: null
+
+evidence_projected_scorer:
+  model:
+    scorer_type: "projected"
+    evidence_dim: 256

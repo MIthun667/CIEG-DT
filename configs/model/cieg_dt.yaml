@@ -1,0 +1,9 @@
+name: "aubmindlab/bert-base-arabertv02-twitter"
+max_length: 160
+evidence_dim: null  # null means direct scorer
+graph_dim: 256
+label_emb_dim: 128
+graph_layers: 2
+dropout: 0.20
+graph_refine_scale: 0.50
+scorer_type: "direct" # choices: direct, projected

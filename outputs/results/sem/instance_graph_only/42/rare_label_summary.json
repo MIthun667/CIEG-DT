@@ -1,0 +1,13 @@
+{
+  "rare_threshold": 217.05,
+  "rare_labels": [
+    "joy",
+    "disgust"
+  ],
+  "common_labels": [
+    "surprise",
+    "sadness",
+    "fear",
+    "anger"
+  ]
+}

@@ -1,0 +1,80 @@
+{
+  "metrics_fixed_threshold": {
+    "micro_f1": 0.5643720441408303,
+    "macro_f1": 0.5500154748392576,
+    "jaccard": 0.3898189209164819,
+    "hamming_loss": 0.3063562453806356
+  },
+  "metrics_dynamic_threshold": {
+    "micro_f1": 0.5643720441408303,
+    "macro_f1": 0.5500154748392576,
+    "jaccard": 0.3898189209164819,
+    "hamming_loss": 0.3063562453806356
+  },
+  "ranking_metrics": {
+    "avg_precision": 0.5717502191743401,
+    "ranking_loss": 0.21871766444937177,
+    "coverage_error": 2.92350332594235,
+    "lrap": 0.7639935944814004
+  },
+  "calibration_metrics": {
+    "ece": 0.16164542351183753,
+    "brier": 0.19856739044189453
+  },
+  "per_label_metrics_summary": [
+    {
+      "label": "surprise",
+      "f1": 0.6350245499181669,
+      "ap": 0.7025074879578092,
+      "mean_prob": 0.425149142742157,
+      "mean_threshold": 0.5,
+      "support": 305
+    },
+    {
+      "label": "anger",
+      "f1": 0.5676470588235294,
+      "ap": 0.606051441168608,
+      "mean_prob": 0.4736746847629547,
+      "mean_threshold": 0.5,
+      "support": 293
+    },
+    {
+      "label": "fear",
+      "f1": 0.534453781512605,
+      "ap": 0.5161227931976806,
+      "mean_prob": 0.4697250425815582,
+      "mean_threshold": 0.5,
+      "support": 216
+    },
+    {
+      "label": "sadness",
+      "f1": 0.6359918200408998,
+      "ap": 0.6631551271041658,
+      "mean_prob": 0.5717437863349915,
+      "mean_threshold": 0.5,
+      "support": 405
+    },
+    {
+      "label": "joy",
+      "f1": 0.4727272727272727,
+      "ap": 0.5100283778886529,
+      "mean_prob": 0.2947084903717041,
+      "mean_threshold": 0.5,
+      "support": 160
+    },
+    {
+      "label": "disgust",
+      "f1": 0.4542483660130719,
+      "ap": 0.43263608772912454,
+      "mean_prob": 0.48243167996406555,
+      "mean_threshold": 0.5,
+      "support": 202
+    }
+  ],
+  "rare_label_metrics": {
+    "micro_f1": 0.4607218683651805,
+    "macro_f1": 0.4634878193701723,
+    "jaccard": 0.21840354767184036,
+    "hamming_loss": 0.28159645232815966
+  }
+}

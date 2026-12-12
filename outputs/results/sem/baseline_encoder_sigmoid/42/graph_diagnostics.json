@@ -1,0 +1,29 @@
+{
+  "label_frequency": {
+    "surprise": 0.3473917841911316,
+    "anger": 0.3285238742828369,
+    "fear": 0.24750277400016785,
+    "sadness": 0.4483906626701355,
+    "joy": 0.16981132328510284,
+    "disgust": 0.22863484919071198
+  },
+  "label_counts": {
+    "surprise": 313,
+    "anger": 296,
+    "fear": 223,
+    "sadness": 404,
+    "joy": 153,
+    "disgust": 206
+  },
+  "graph_density": 1.0,
+  "average_entropy": 1.5027984380722046,
+  "entropy_per_label": {
+    "surprise": 1.5731303691864014,
+    "anger": 1.549004077911377,
+    "fear": 1.5367107391357422,
+    "sadness": 1.5392374992370605,
+    "joy": 1.3083406686782837,
+    "disgust": 1.5103672742843628
+  },
+  "n_samples": 901
+}

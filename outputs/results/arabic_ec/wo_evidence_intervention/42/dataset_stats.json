@@ -1,0 +1,104 @@
+{
+  "train": {
+    "split": "train",
+    "n_samples": 2278,
+    "n_labels": 11,
+    "avg_text_len_chars": 88.63213345039509,
+    "avg_labels_per_sample": 2.2673397717295876,
+    "empty_label_rows": 15,
+    "label_counts": {
+      "anger": 899,
+      "anticipation": 206,
+      "disgust": 433,
+      "fear": 391,
+      "joy": 605,
+      "love": 562,
+      "optimism": 561,
+      "pessimism": 499,
+      "sadness": 842,
+      "surprise": 47,
+      "trust": 120
+    },
+    "label_ratios": {
+      "anger": 0.39464442493415275,
+      "anticipation": 0.09043020193151888,
+      "disgust": 0.1900790166812994,
+      "fear": 0.17164179104477612,
+      "joy": 0.2655838454784899,
+      "love": 0.2467076382791923,
+      "optimism": 0.2462686567164179,
+      "pessimism": 0.21905179982440737,
+      "sadness": 0.36962247585601404,
+      "surprise": 0.020632133450395083,
+      "trust": 0.05267778753292362
+    }
+  },
+  "dev": {
+    "split": "dev",
+    "n_samples": 585,
+    "n_labels": 11,
+    "avg_text_len_chars": 87.52991452991454,
+    "avg_labels_per_sample": 2.3692307692307693,
+    "empty_label_rows": 2,
+    "label_counts": {
+      "anger": 215,
+      "anticipation": 57,
+      "disgust": 106,
+      "fear": 94,
+      "joy": 179,
+      "love": 175,
+      "optimism": 169,
+      "pessimism": 125,
+      "sadness": 217,
+      "surprise": 13,
+      "trust": 36
+    },
+    "label_ratios": {
+      "anger": 0.36752136752136755,
+      "anticipation": 0.09743589743589744,
+      "disgust": 0.1811965811965812,
+      "fear": 0.1606837606837607,
+      "joy": 0.305982905982906,
+      "love": 0.29914529914529914,
+      "optimism": 0.28888888888888886,
+      "pessimism": 0.21367521367521367,
+      "sadness": 0.37094017094017095,
+      "surprise": 0.022222222222222223,
+      "trust": 0.06153846153846154
+    }
+  },
+  "test": {
+    "split": "test",
+    "n_samples": 1518,
+    "n_labels": 11,
+    "avg_text_len_chars": 89.51844532279316,
+    "avg_labels_per_sample": 2.3405797101449277,
+    "empty_label_rows": 8,
+    "label_counts": {
+      "anger": 609,
+      "anticipation": 158,
+      "disgust": 316,
+      "fear": 295,
+      "joy": 393,
+      "love": 367,
+      "optimism": 344,
+      "pessimism": 377,
+      "sadness": 579,
+      "surprise": 38,
+      "trust": 77
+    },
+    "label_ratios": {
+      "anger": 0.40118577075098816,
+      "anticipation": 0.10408432147562582,
+      "disgust": 0.20816864295125165,
+      "fear": 0.19433465085638998,
+      "joy": 0.25889328063241107,
+      "love": 0.24176548089591568,
+      "optimism": 0.22661396574440051,
+      "pessimism": 0.24835309617918314,
+      "sadness": 0.3814229249011858,
+      "surprise": 0.025032938076416336,
+      "trust": 0.050724637681159424
+    }
+  }
+}

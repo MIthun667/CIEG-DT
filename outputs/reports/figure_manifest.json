@@ -1,0 +1,4 @@
+{
+  "main_results_plot": "outputs/figures/main_results.png",
+  "reliability_curve": "outputs/figures/reliability_curve.png"
+}
